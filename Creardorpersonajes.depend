@@ -1,0 +1,305 @@
+# depslib dependency file v1.0
+1584205420 source:c:\users\asura\onedrive\escritorio\universidad del valle - programacion\codeblocks c++\repaso\creardorpersonajes\main.cpp
+	<iostream>
+
+1750306925 source:c:\users\asura\onedrive\escritorio\universidad del valle - programacion\codeblocks c++\repaso\creardorpersonajes\personaje.cpp
+	"Personaje.h"
+	<string>
+	<iostream>
+	<cstdlib>
+
+1750306868 c:\users\asura\onedrive\escritorio\universidad del valle - programacion\codeblocks c++\repaso\creardorpersonajes\personaje.h
+	<string>
+	<iostream>
+
+1750309238 source:c:\users\asura\onedrive\escritorio\universidad del valle - programacion\codeblocks c++\repaso\creardorpersonajes\arma.cpp
+	"Arma.h"
+	<string>
+	<iostream>
+	<cstdlib>
+
+1750308816 c:\users\asura\onedrive\escritorio\universidad del valle - programacion\codeblocks c++\repaso\creardorpersonajes\arma.h
+	<string>
+	<iostream>
+
+1750309609 source:c:\users\asura\onedrive\escritorio\universidad del valle - programacion\codeblocks c++\repaso\creardorpersonajes\runa.cpp
+	"Runa.h"
+	<string>
+	<iostream>
+	<cstdlib>
+
+1750309492 c:\users\asura\onedrive\escritorio\universidad del valle - programacion\codeblocks c++\repaso\creardorpersonajes\runa.h
+	<string>
+	<iostream>
+
+1750388153 source:c:\users\asura\onedrive\escritorio\creardorpersonajes\arma.cpp
+	"Arma.h"
+	<string>
+	<iostream>
+	<cstdlib>
+
+1750387524 c:\users\asura\onedrive\escritorio\creardorpersonajes\arma.h
+	<string>
+	<iostream>
+
+1584205420 source:c:\users\asura\onedrive\escritorio\creardorpersonajes\main.cpp
+	<iostream>
+
+1750306925 source:c:\users\asura\onedrive\escritorio\creardorpersonajes\personaje.cpp
+	"Personaje.h"
+	<string>
+	<iostream>
+	<cstdlib>
+
+1750387554 c:\users\asura\onedrive\escritorio\creardorpersonajes\personaje.h
+	<string>
+	<iostream>
+
+1750389863 source:c:\users\asura\onedrive\escritorio\creardorpersonajes\runa.cpp
+	"Runa.h"
+	<string>
+	<iostream>
+	<cstdlib>
+
+1750387554 c:\users\asura\onedrive\escritorio\creardorpersonajes\runa.h
+	<string>
+	<iostream>
+
+1750310439 source:c:\users\asura\onedrive\escritorio\creardorpersonajes\barbaro.cpp
+
+1750388682 source:c:\users\asura\onedrive\escritorio\creardorpersonajes\baston.cpp
+	<string>
+	<iostream>
+	"Baston.h"
+
+1750388169 source:c:\users\asura\onedrive\escritorio\creardorpersonajes\daga.cpp
+	<string>
+	<iostream>
+	"Daga.h"
+
+1750310459 source:c:\users\asura\onedrive\escritorio\creardorpersonajes\ladron.cpp
+
+1750388682 source:c:\users\asura\onedrive\escritorio\creardorpersonajes\libro.cpp
+	<string>
+	<iostream>
+	"Libro.h"
+
+1750310366 source:c:\users\asura\onedrive\escritorio\creardorpersonajes\mago.cpp
+
+1750388682 source:c:\users\asura\onedrive\escritorio\creardorpersonajes\mandoble.cpp
+	<string>
+	<iostream>
+	"Mandoble.h"
+
+1750310477 source:c:\users\asura\onedrive\escritorio\creardorpersonajes\nigromante.cpp
+
+1750388153 c:\users\asura\onedrive\escritorio\creardorpersonajes\daga.h
+	<string>
+	<iostream>
+	"Arma.h"
+
+1750388236 c:\users\asura\onedrive\escritorio\creardorpersonajes\baston.h
+	<string>
+	<iostream>
+	"Arma.h"
+
+1750388388 c:\users\asura\onedrive\escritorio\creardorpersonajes\libro.h
+	<string>
+	<iostream>
+	"Arma.h"
+
+1750388388 c:\users\asura\onedrive\escritorio\creardorpersonajes\mandoble.h
+	<string>
+	<iostream>
+	"Arma.h"
+
+1750389727 source:c:\users\asura\onedrive\escritorio\creardorpersonajes\defense.cpp
+	<cstdlib>
+
+1750390155 source:c:\users\asura\onedrive\escritorio\creardorpersonajes\mana.cpp
+	<cstdlib>
+	<string>
+	<iostream>
+	"Mana.h"
+
+1750389771 source:c:\users\asura\onedrive\escritorio\creardorpersonajes\speed.cpp
+	<cstdlib>
+	<string>
+	<iostream>
+	"Speed.h"
+
+1750390014 source:c:\users\asura\onedrive\escritorio\creardorpersonajes\strength.cpp
+	<cstdlib>
+	<string>
+	<iostream>
+	"Strength.h"
+
+1750389256 c:\users\asura\onedrive\escritorio\creardorpersonajes\speed.h
+	<string>
+	<iostream>
+	"Runa.h"
+
+1750389256 c:\users\asura\onedrive\escritorio\creardorpersonajes\strength.h
+	<string>
+	<iostream>
+	"Runa.h"
+
+1750389306 c:\users\asura\onedrive\escritorio\creardorpersonajes\mana.h
+	<string>
+	<iostream>
+	"Runa.h"
+
+1750388153 source:c:\users\zjuan\onedrive\desktop\proyecto final c++\creardorpersonajes\arma.cpp
+	"Arma.h"
+	<string>
+	<iostream>
+	<cstdlib>
+
+1750387524 c:\users\zjuan\onedrive\desktop\proyecto final c++\creardorpersonajes\arma.h
+	<string>
+	<iostream>
+
+1750630161 source:c:\users\zjuan\onedrive\desktop\proyecto final c++\creardorpersonajes\barbaro.cpp
+	"Barbaro.h"
+	<iostream>
+	<cstdlib>
+
+1750388682 source:c:\users\zjuan\onedrive\desktop\proyecto final c++\creardorpersonajes\baston.cpp
+	<string>
+	<iostream>
+	"Baston.h"
+
+1750388236 c:\users\zjuan\onedrive\desktop\proyecto final c++\creardorpersonajes\baston.h
+	<string>
+	<iostream>
+	"Arma.h"
+
+1750388169 source:c:\users\zjuan\onedrive\desktop\proyecto final c++\creardorpersonajes\daga.cpp
+	<string>
+	<iostream>
+	"Daga.h"
+
+1750388153 c:\users\zjuan\onedrive\desktop\proyecto final c++\creardorpersonajes\daga.h
+	<string>
+	<iostream>
+	"Arma.h"
+
+1750626853 source:c:\users\zjuan\onedrive\desktop\proyecto final c++\creardorpersonajes\defense.cpp
+	<cstdlib>
+	<string>
+	<iostream>
+	"Defense.h"
+
+1750616728 c:\users\zjuan\onedrive\desktop\proyecto final c++\creardorpersonajes\defense.h
+	<string>
+	<iostream>
+	"Runa.h"
+
+1750635351 c:\users\zjuan\onedrive\desktop\proyecto final c++\creardorpersonajes\runa.h
+	<string>
+	<iostream>
+
+1750627331 source:c:\users\zjuan\onedrive\desktop\proyecto final c++\creardorpersonajes\ladron.cpp
+	"Ladron.h"
+	<iostream>
+
+1750388682 source:c:\users\zjuan\onedrive\desktop\proyecto final c++\creardorpersonajes\libro.cpp
+	<string>
+	<iostream>
+	"Libro.h"
+
+1750388388 c:\users\zjuan\onedrive\desktop\proyecto final c++\creardorpersonajes\libro.h
+	<string>
+	<iostream>
+	"Arma.h"
+
+1750627331 source:c:\users\zjuan\onedrive\desktop\proyecto final c++\creardorpersonajes\mago.cpp
+	"Mago.h"
+	<iostream>
+
+1750626833 source:c:\users\zjuan\onedrive\desktop\proyecto final c++\creardorpersonajes\mana.cpp
+	<cstdlib>
+	<string>
+	<iostream>
+	"Mana.h"
+
+1750621461 c:\users\zjuan\onedrive\desktop\proyecto final c++\creardorpersonajes\mana.h
+	<string>
+	<iostream>
+	"Runa.h"
+
+1750388682 source:c:\users\zjuan\onedrive\desktop\proyecto final c++\creardorpersonajes\mandoble.cpp
+	<string>
+	<iostream>
+	"Mandoble.h"
+
+1750388388 c:\users\zjuan\onedrive\desktop\proyecto final c++\creardorpersonajes\mandoble.h
+	<string>
+	<iostream>
+	"Arma.h"
+
+1750310477 source:c:\users\zjuan\onedrive\desktop\proyecto final c++\creardorpersonajes\nigromante.cpp
+
+1750635351 source:c:\users\zjuan\onedrive\desktop\proyecto final c++\creardorpersonajes\runa.cpp
+	"Runa.h"
+	"Personaje.h"
+	<string>
+	<iostream>
+	<cstdlib>
+
+1750626834 source:c:\users\zjuan\onedrive\desktop\proyecto final c++\creardorpersonajes\speed.cpp
+	<cstdlib>
+	<string>
+	<iostream>
+	"Speed.h"
+
+1750615983 c:\users\zjuan\onedrive\desktop\proyecto final c++\creardorpersonajes\speed.h
+	<string>
+	<iostream>
+	"Runa.h"
+
+1750626834 source:c:\users\zjuan\onedrive\desktop\proyecto final c++\creardorpersonajes\strength.cpp
+	<cstdlib>
+	<string>
+	<iostream>
+	"Strength.h"
+
+1750616572 c:\users\zjuan\onedrive\desktop\proyecto final c++\creardorpersonajes\strength.h
+	<string>
+	<iostream>
+	"Runa.h"
+
+1750626988 source:c:\users\zjuan\onedrive\desktop\proyecto final c++\creardorpersonajes\personaje.cpp
+	"Personaje.h"
+	<string>
+	<iostream>
+	<cstdlib>
+
+1750630161 c:\users\zjuan\onedrive\desktop\proyecto final c++\creardorpersonajes\personaje.h
+	<string>
+
+1750636081 source:c:\users\zjuan\onedrive\desktop\proyecto final c++\creardorpersonajes\main.cpp
+	<iostream>
+	<vector>
+	"Personaje.h"
+	"Barbaro.h"
+	"Mago.h"
+	"Ladron.h"
+	"Runa.h"
+	"Speed.h"
+	"Strength.h"
+	"Defense.h"
+	"Mana.h"
+	<cstdlib>
+
+1750627331 c:\users\zjuan\onedrive\desktop\proyecto final c++\creardorpersonajes\barbaro.h
+	"Personaje.h"
+
+1750627331 c:\users\zjuan\onedrive\desktop\proyecto final c++\creardorpersonajes\ladron.h
+	"Personaje.h"
+
+1750627331 c:\users\zjuan\onedrive\desktop\proyecto final c++\creardorpersonajes\mago.h
+	<string>
+	<iostream>
+	"Personaje.h"
+
